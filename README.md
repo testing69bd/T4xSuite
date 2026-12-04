@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<div align="center">
-
 <h3>
   <img src="assets/logo.png" alt="" width="10%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite - Open-Source Non-Root Android HTTP/HTTPS Intercepting Proxy & Burp Suite Mobile Alternative" title="T4xSuite Android Web Security Testing Workbench" width="68%" align="middle" />
 </h3>
