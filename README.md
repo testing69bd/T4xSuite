@@ -3,9 +3,6 @@
 
 <img src="assets/logo.png" alt="T4xSuite Logo" width="10%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite" width="68%" align="middle" />
 
-
-# T4xSuite
-
 **Open-Source, Non-Root Android HTTP/HTTPS Intercepting Proxy, AI Security Assistant & HTTP Repeater**
 
 [![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-D6B56D?style=flat&logo=android&logoColor=D6B56D&labelColor=080A0E)](https://github.com/tausifzaman/T4xSuite/releases/latest)
