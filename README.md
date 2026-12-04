@@ -38,20 +38,12 @@ You can also check for new releases anytime directly inside the app via **About 
 ## Screenshots
 
 <div align="center">
-
-| Browser & Smart Search | Proxy & User CA Lab |
-| :---: | :---: |
-| <img src="assets/browser.jpg" alt="T4xSuite Testing Browser and Smart Address Bar" width="270" /> | <img src="assets/proxy2.jpg" alt="T4xSuite Loopback HTTP/HTTPS Proxy and CA Detection" width="270" /> |
-
-| Traffic History | About & Update Checker |
-| :---: | :---: |
-| <img src="assets/history.jpg" alt="T4xSuite Live HTTP/HTTPS Traffic History" width="270" /> | <img src="assets/about.jpg" alt="T4xSuite About, Setup Tutorial and GitHub Release Checker" width="270" /> |
-
-| Raw HTTP Repeater |
-| :---: |
-| <img src="assets/repeater.jpg" alt="T4xSuite Standalone Raw HTTP/1.1 Repeater" width="580" /> |
+  <img src="assets/1.jpg" alt="T4xSuite Isolated Testing Browser, Selected-App VPN Proxy, and Live HTTP/HTTPS Traffic History" width="100%" />
+  <img src="assets/2.jpg" alt="T4xSuite Multi-Tab Raw HTTP Repeater, Native AI Security Assistant, and About Screen" width="100%" />
+</p>
 
 </div>
+
 
 ---
 
