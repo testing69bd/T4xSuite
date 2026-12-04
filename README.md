@@ -31,7 +31,7 @@ It combines an isolated testing browser, a **Dual-Mode** loopback HTTP/HTTPS MIT
 1. Visit the **[GitHub Releases](https://github.com/tausifzaman/T4xSuite/releases/latest)** page.
 2. Download the latest `T4xSuite.apk` file under **Assets**.
 
-> You can also check for new releases anytime directly inside the app via **About > Check update**, which opens an OBSIDIAN release dialog with Markdown changelogs and direct in-app APK download.
+> You can also check for new releases anytime directly inside the app via **About > Check update**
 
 
 ## Screenshots
