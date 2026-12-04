@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="assets/logo.png" alt="T4xSuite Logo" width="10%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite" width="68%" align="middle" />
+<h1>
+  <img src="assets/logo.png" alt="" width="10%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite - Open-Source Non-Root Android HTTP/HTTPS Intercepting Proxy & Burp Suite Mobile Alternative" title="T4xSuite Android Web Security Testing Workbench" width="68%" align="middle" />
+</h1>
 
 **Open-Source, Non-Root Android HTTP/HTTPS Intercepting Proxy, AI Security Assistant & HTTP Repeater**
 
