@@ -3,7 +3,6 @@
 
 <img src="assets/logo.png" alt="T4xSuite Logo" width="14%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite" width="68%" align="middle" />
 
-</div>
 
 # T4xSuite
 
