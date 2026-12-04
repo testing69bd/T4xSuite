@@ -19,7 +19,7 @@
 
 ## Overview
 
-**T4xSuite** (in-app header: **T4X SUITE**) is a free, **open-source**, **non-root** native Android web security testing workbench built as a lightweight **Burp Suite mobile alternative** for bug bounty hunters, penetration testers, security researchers, and Android developers.
+**T4xSuite** is a free, **open-source**, **non-root** native Android web security testing workbench built as a lightweight **Burp Suite mobile alternative** for bug bounty hunters, penetration testers, security researchers, and Android developers.
 
 It combines an isolated testing browser, a **Dual-Mode** loopback HTTP/HTTPS MITM proxy (working both **without VPN** for the built-in browser and **with an optional per-app local VPN** for third-party browsers like Brave/Chrome and external APKs), inline request/response interception, disk-spooled high-capacity traffic history, a multi-tab raw HTTP/1.1 Repeater with Decoder/Comparer/Intruder tools, and a **Native AI Security Assistant** (`@history`, `@repeater`, `@proxy`) directly on your Android device—with **zero root required**, **zero trackers**, and **no desktop PC**.
 
