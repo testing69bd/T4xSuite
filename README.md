@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/logo.png" alt="T4xSuite Logo" width="9%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite" width="68%" align="middle" />
+<img src="assets/logo.png" alt="T4xSuite Logo" width="10%" align="middle" />&nbsp;&nbsp;<img src="assets/t4xsuite2.svg" alt="T4xSuite" width="68%" align="middle" />
 
 
 # T4xSuite
